@@ -82,7 +82,11 @@ I'm a Computer Science Engineering student who enjoys building practical applica
 ### 📊 Data & AI
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=py,tensorflow,pytorch,pandas,numpy" alt="Python, TensorFlow, PyTorch, Pandas, NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
 </p>
 
 ### 🗄️ Databases
