@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="q0-t">
+  <title id="q0-t">Hidden India: Discover destinations across India, with an AI travel assistant.</title>
+  <defs>
+    <linearGradient id="q0-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#130A24"/><stop offset="1" stop-color="#0C0618"/>
+    </linearGradient>
+    <radialGradient id="q0-glow" cx="82%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#6D28D9" stop-opacity=".7"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="q0-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#A78BFA" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="q0-glowf" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="q0-clip"><rect width="1200" height="370" rx="18"/></clipPath>
+    <linearGradient id="q0-trace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F3FF"/><stop offset=".45" stop-color="#D8B4FE"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .q0-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .q0-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .q0-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .q0-in { animation: q0-in 1.2s cubic-bezier(.16,1,.3,1) both; }
+    .q0-d1 { animation-delay: .15s; } .q0-d2 { animation-delay: .4s; }
+    .q0-chip { animation: q0-chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    @keyframes q0-chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .q0-draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: q0-draw 2s cubic-bezier(.65,0,.35,1) .5s forwards; }
+    @keyframes q0-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes q0-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .q0-in, .q0-chip { animation: none; } .q0-draw { animation: none; stroke-dashoffset: 0; } }
+    .q0-trace { stroke-dasharray: 564 3136; stroke-dashoffset: 3700; animation: q0-trace 7s linear infinite; }
+    @keyframes q0-trace { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .q0-trace { display: none; } }
+  </style>
+  <g clip-path="url(#q0-clip)">
+    <rect width="1200" height="370" fill="url(#q0-bg)"/>
+    <rect x="720" width="480" height="370" fill="url(#q0-grid)"/>
+    <rect width="1200" height="370" fill="url(#q0-glow)"/>
+    <g class="q0-in q0-d1"><text class="q0-mono" x="56" y="62" font-size="12" letter-spacing="2.6" fill="#A78BFA">01 · TRAVEL · AI · ANDROID</text><text class="q0-serif" x="54" y="126" font-size="52" font-weight="300" letter-spacing="-1.5" fill="#F5F3FF">Hidden India</text><text class="q0-sans" x="56" y="166" font-size="17" fill="#ABA3C2">Discover destinations across India, with an AI travel assistant.</text><text class="q0-mono" x="56" y="200" font-size="12.5" fill="#D8B4FE"><tspan fill="#A78BFA">BUILT ›</tspan> maps, AI translation, hotel info, offline content, SOS, auth</text><line class="q0-draw" x1="56" y1="226" x2="680" y2="226" stroke="#A78BFA" stroke-opacity=".3"/><g transform="translate(56 266)"><text class="q0-serif" font-size="34" font-weight="300" fill="#F5F3FF">AI</text><text class="q0-sans" y="24" font-size="12.5" fill="#ABA3C2">travel assistant</text></g><g transform="translate(261 266)"><text class="q0-serif" font-size="34" font-weight="300" fill="#F5F3FF">SOS</text><text class="q0-sans" y="24" font-size="12.5" fill="#ABA3C2">emergency help</text></g><g transform="translate(466 266)"><text class="q0-serif" font-size="34" font-weight="300" fill="#F5F3FF">Offline</text><text class="q0-sans" y="24" font-size="12.5" fill="#ABA3C2">saved content</text></g><g class="q0-chip" style="animation-delay:1.00s"><rect x="56" y="314" width="56" height="26" rx="13" fill="#1C1033" stroke="#A78BFA" stroke-opacity=".5"/><text class="q0-mono" x="84.0" y="331" font-size="11.5" text-anchor="middle" fill="#D8B4FE">React</text></g><g class="q0-chip" style="animation-delay:1.12s"><rect x="120" y="314" width="92" height="26" rx="13" fill="#1C1033" stroke="#A78BFA" stroke-opacity=".5"/><text class="q0-mono" x="166.0" y="331" font-size="11.5" text-anchor="middle" fill="#D8B4FE">JavaScript</text></g><g class="q0-chip" style="animation-delay:1.24s"><rect x="220" y="314" width="70" height="26" rx="13" fill="#1C1033" stroke="#A78BFA" stroke-opacity=".5"/><text class="q0-mono" x="255.0" y="331" font-size="11.5" text-anchor="middle" fill="#D8B4FE">AI APIs</text></g><g class="q0-chip" style="animation-delay:1.36s"><rect x="298" y="314" width="114" height="26" rx="13" fill="#1C1033" stroke="#A78BFA" stroke-opacity=".5"/><text class="q0-mono" x="355.0" y="331" font-size="11.5" text-anchor="middle" fill="#D8B4FE">OpenStreetMap</text></g><g class="q0-chip" style="animation-delay:1.48s"><rect x="420" y="314" width="70" height="26" rx="13" fill="#1C1033" stroke="#A78BFA" stroke-opacity=".5"/><text class="q0-mono" x="455.0" y="331" font-size="11.5" text-anchor="middle" fill="#D8B4FE">Android</text></g></g><g class="q0-in q0-d2"><path class="q0-draw" d="M790 260 C 840 150, 900 290, 960 180 S 1080 230, 1130 100" fill="none" stroke="#D8B4FE" stroke-width="1.5"/><circle r="4.5" fill="#F5F3FF" filter="url(#q0-glowf)"><animateMotion dur="5s" repeatCount="indefinite" path="M790 260 C 840 150, 900 290, 960 180 S 1080 230, 1130 100"/></circle><circle cx="790" cy="260" r="8" fill="#6D28D9" stroke="#D8B4FE"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="960" cy="180" r="8" fill="#6D28D9" stroke="#D8B4FE"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="1130" cy="100" r="8" fill="#6D28D9" stroke="#D8B4FE"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle><text class="q0-mono" x="790" y="295" font-size="12" text-anchor="middle" fill="#F5F3FF">discover</text><text class="q0-mono" x="975" y="150" font-size="12" text-anchor="middle" fill="#F5F3FF">AI assistant</text><text class="q0-mono" x="1120" y="75" font-size="12" text-anchor="middle" fill="#F5F3FF">SOS</text></g>
+    <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#A78BFA" stroke-opacity=".2"/>
+    <rect class="q0-trace" style="animation-delay:-1.7s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#q0-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
