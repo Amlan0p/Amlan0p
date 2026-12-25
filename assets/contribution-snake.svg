@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="hm-title hm-desc">
   <title id="hm-title">GitHub contributions for @Amlan0p</title>
-  <desc id="hm-desc">208 contributions from 21 Dec 2025 to 24 Dec 2026: 17 active days, longest streak 5 days, busiest day 44 contributions on 29 Mar 2026. Source: public GitHub contribution calendar, snapshot 24 Dec 2026.</desc>
+  <desc id="hm-desc">208 contributions from 21 Dec 2025 to 25 Dec 2026: 17 active days, longest streak 5 days, busiest day 44 contributions on 29 Mar 2026. Source: public GitHub contribution calendar, snapshot 25 Dec 2026.</desc>
   <defs>
     <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#130A24"/><stop offset="1" stop-color="#0C0618"/>
@@ -37,7 +37,7 @@
     <g transform="translate(760 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#A78BFA">ACTIVE DAYS</text>
       <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F5F3FF">17</text>
-      <text class="hm-mono" y="64" font-size="9.5" fill="#ABA3C2">of 369 days</text>
+      <text class="hm-mono" y="64" font-size="9.5" fill="#ABA3C2">of 370 days</text>
     </g>
     <g transform="translate(910 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#A78BFA">LONGEST STREAK</text>
@@ -428,6 +428,7 @@
     <rect class="hm-c" style="animation-delay:1.294s" x="1106" y="220" width="15" height="15" rx="3.5" fill="#D8B4FE" filter="url(#hm-glow)"><title>30 contributions · 22 Dec 2026</title><animate attributeName="fill" values="#D8B4FE;#140C24" keyTimes="0;0.8424" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.322s" x="1106" y="239" width="15" height="15" rx="3.5" fill="#D8B4FE" filter="url(#hm-glow)"><title>35 contributions · 23 Dec 2026</title><animate attributeName="fill" values="#D8B4FE;#140C24" keyTimes="0;0.8447" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.351s" x="1106" y="258" width="15" height="15" rx="3.5" fill="#6D28D9"><title>12 contributions · 24 Dec 2026</title><animate attributeName="fill" values="#6D28D9;#140C24" keyTimes="0;0.8470" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.380s" x="1106" y="277" width="15" height="15" rx="3.5" fill="#140C24"><title>0 contributions · 25 Dec 2026</title></rect>
   </g>
 
   <g class="hm-motion">
@@ -484,7 +485,7 @@
     </g>
 
   <g class="hm-fade">
-    <text class="hm-mono" x="56" y="382" font-size="10.5" fill="#ABA3C2">Source: public GitHub contribution calendar for @Amlan0p · snapshot 24 Dec 2026 · refreshed daily</text>
+    <text class="hm-mono" x="56" y="382" font-size="10.5" fill="#ABA3C2">Source: public GitHub contribution calendar for @Amlan0p · snapshot 25 Dec 2026 · refreshed daily</text>
     <text class="hm-mono" x="984" y="382" font-size="10.5" fill="#ABA3C2">Less</text>
     <rect x="1020" y="372" width="12" height="12" rx="3" fill="#140C24"/><rect x="1038" y="372" width="12" height="12" rx="3" fill="#2E1065"/><rect x="1056" y="372" width="12" height="12" rx="3" fill="#6D28D9"/><rect x="1074" y="372" width="12" height="12" rx="3" fill="#9333EA"/><rect x="1092" y="372" width="12" height="12" rx="3" fill="#D8B4FE"/>
     <text class="hm-mono" x="1114" y="382" font-size="10.5" fill="#ABA3C2">More</text>
